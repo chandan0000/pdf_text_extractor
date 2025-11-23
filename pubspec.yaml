@@ -34,18 +34,14 @@ dependencies:
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.8
-  # Direct PDF text extraction for text-based PDFs
   syncfusion_flutter_pdf: ^27.1.36
   
-  # OCR for image-based PDFs
   google_mlkit_text_recognition: ^0.15.0
   
   pdf_render: ^1.4.12
   
-  # File picker
   file_picker: ^10.3.7
   
-  # State management
   flutter_bloc: ^8.1.6
   equatable: ^2.0.5
 
